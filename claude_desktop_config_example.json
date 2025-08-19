@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "powerpoint-editor": {
+      "command": "python",
+      "args": ["/absolute/path/to/pptx_mcp_server.py", "--stdio"],
+      "env": {
+        "PYTHONPATH": "/absolute/path/to/powerpoint-mcp-server"
+      }
+    }
+  }
+}
